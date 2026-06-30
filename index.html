@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miyago — UI/UX Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="logo">Miyago</a>
+
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#works">Works</a></li>
+                    <li><a href="#notes">Notes</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                </ul>
+            </nav>
+
+            <a href="tel:+01212345678" class="header__phone">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                +82 (031) 000 1111
+            </a>
+
+            <button class="hamburger" id="hamburger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero">
+            <div class="container hero__grid">
+                <div class="hero__left">
+                    <h1 class="hero__title">Hey There,<br>I'm Miyago</h1>
+                    <a href="mailto:kmko00@naver.com" class="hero__email">kmko00@naver.com</a>
+                    <div class="hero__stat">
+                        <span class="hero__stat-number">10</span>
+                        <span class="hero__stat-label">Years<br>Experience</span>
+                    </div>
+                </div>
+
+                <div class="hero__center">
+                    <img
+                        src="images/kids.png"
+                        alt="두 아이"
+                        class="hero__photo"
+                    >
+                </div>
+
+                <div class="hero__right">
+                    <p class="hero__tagline">"I'm a proud wife and a mother to two boys."</p>
+                    <div class="hero__badge">
+                        <svg class="hero__badge-icon" viewBox="0 0 80 80" fill="none">
+                            <circle cx="40" cy="40" r="38" stroke="#2D6A4F" stroke-width="2" fill="none"/>
+                            <path d="M40 18 L44 32 L58 32 L47 40 L51 54 L40 46 L29 54 L33 40 L22 32 L36 32 Z" fill="#2D6A4F"/>
+                        </svg>
+                        <span>A passionate life</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section class="services" id="services">
+            <div class="container services__grid">
+                <div class="services__list">
+                    <div class="service-item">
+                        <div class="service-item__icon service-item__icon--teal">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                                <path d="M8 21h8M12 17v4"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Website Design</h3>
+                            <p>75 Projects</p>
+                        </div>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-item__icon service-item__icon--yellow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="5" y="2" width="14" height="20" rx="2"/>
+                                <path d="M12 18h.01"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Mobile App Design</h3>
+                            <p>63 Projects</p>
+                        </div>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-item__icon service-item__icon--orange">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Brand Identity</h3>
+                            <p>47 Projects</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="services__content">
+                    <h2 class="section-title">What do I help?</h2>
+                    <p>Studying history allows us to gain valuable insights into the past, which in turn helps us understand the present and plan for the future. By examining historical events, we can identify patterns and trends that shape our world today.</p>
+                    <p>Design is not just about making things look good — it's about solving problems and creating meaningful experiences that connect people with brands and products they love.</p>
+                    <div class="services__stats">
+                        <div class="stat-block">
+                            <span class="stat-block__number">285+</span>
+                            <span class="stat-block__label">Project Completed</span>
+                        </div>
+                        <div class="stat-block">
+                            <span class="stat-block__number">190+</span>
+                            <span class="stat-block__label">Happy Clients</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section class="experience" id="experience">
+            <div class="container">
+                <h2 class="section-title section-title--center">My Work Experience</h2>
+                <div class="timeline">
+                    <div class="timeline__item">
+                        <div class="timeline__meta">
+                            <span class="timeline__company">Self-Employed, Brisbane</span>
+                            <span class="timeline__date">2016 — Present</span>
+                        </div>
+                        <div class="timeline__dot"></div>
+                        <div class="timeline__content">
+                            <h3>Visual Designer</h3>
+                            <p>I work with clients to create visual identities, marketing materials, and digital assets that communicate their brand story effectively across all touchpoints.</p>
+                        </div>
+                    </div>
+                    <div class="timeline__item">
+                        <div class="timeline__meta">
+                            <span class="timeline__company">New Man Services</span>
+                            <span class="timeline__date">2014 — 2016</span>
+                        </div>
+                        <div class="timeline__dot"></div>
+                        <div class="timeline__content">
+                            <h3>UI/UX Designer</h3>
+                            <p>Led the design of mobile and web applications, conducting user research and creating wireframes, prototypes, and high-fidelity mockups for diverse client projects.</p>
+                        </div>
+                    </div>
+                    <div class="timeline__item">
+                        <div class="timeline__meta">
+                            <span class="timeline__company">Global Solution</span>
+                            <span class="timeline__date">2012 — 2014</span>
+                        </div>
+                        <div class="timeline__dot"></div>
+                        <div class="timeline__content">
+                            <h3>Lead UI/UX Designer</h3>
+                            <p>Managed a team of designers, established design systems, and delivered end-to-end product design for enterprise software solutions used by thousands of users worldwide.</p>
+                        </div>
+                    </div>
+                    <div class="timeline__item">
+                        <div class="timeline__meta">
+                            <span class="timeline__company">Wavelength Water</span>
+                            <span class="timeline__date">2010 — 2012</span>
+                        </div>
+                        <div class="timeline__dot"></div>
+                        <div class="timeline__content">
+                            <h3>Web Designer</h3>
+                            <p>Designed and developed responsive websites for small businesses, focusing on clean aesthetics, intuitive navigation, and conversion-optimized layouts.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Works -->
+        <section class="works" id="works">
+            <div class="container">
+                <div class="works__header">
+                    <h2 class="section-title">My Latest Works</h2>
+                    <a href="#" class="works__view-all">View All Works →</a>
+                </div>
+                <div class="works__grid">
+                    <article class="work-card work-card--yellow">
+                        <span class="work-card__tag">App Design</span>
+                        <h3 class="work-card__title">Agency Website</h3>
+                        <div class="work-card__mockups">
+                            <div class="mockup mockup--phone mockup--1"></div>
+                            <div class="mockup mockup--phone mockup--2"></div>
+                        </div>
+                    </article>
+                    <article class="work-card work-card--teal">
+                        <span class="work-card__tag">Web Design</span>
+                        <h3 class="work-card__title">Agency Website</h3>
+                        <div class="work-card__mockups">
+                            <div class="mockup mockup--desktop"></div>
+                        </div>
+                    </article>
+                    <article class="work-card work-card--green">
+                        <span class="work-card__tag">Brand Design</span>
+                        <h3 class="work-card__title">Creative Studio</h3>
+                        <div class="work-card__mockups">
+                            <div class="mockup mockup--phone mockup--3"></div>
+                            <div class="mockup mockup--phone mockup--4"></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials" id="notes">
+            <div class="container">
+                <h2 class="section-title section-title--center">People talk about us</h2>
+                <p class="testimonials__subtitle">Some of the people I've had the pleasure to work with over the years.</p>
+
+                <div class="testimonials__slider">
+                    <div class="testimonials__track" id="testimonialTrack">
+                        <div class="testimonial-card">
+                            <blockquote>"Miyago transformed our brand identity completely. His attention to detail and creative vision exceeded all our expectations. Highly recommended!"</blockquote>
+                            <div class="testimonial-card__author">
+                                <img src="https://i.pravatar.cc/80?img=12" alt="Sarah Mitchell">
+                                <div>
+                                    <strong>Sarah Mitchell</strong>
+                                    <span>CEO, TechStart</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <blockquote>"Working with Miyago was a game-changer for our product. The UI/UX design he delivered increased our user engagement by 40% within the first month."</blockquote>
+                            <div class="testimonial-card__author">
+                                <img src="https://i.pravatar.cc/80?img=33" alt="James Chen">
+                                <div>
+                                    <strong>James Chen</strong>
+                                    <span>Product Manager, AppFlow</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <blockquote>"Exceptional designer with a keen eye for simplicity. Miyago understood our vision from day one and delivered a website that truly represents our brand."</blockquote>
+                            <div class="testimonial-card__author">
+                                <img src="https://i.pravatar.cc/80?img=45" alt="Emily Rodriguez">
+                                <div>
+                                    <strong>Emily Rodriguez</strong>
+                                    <span>Founder, Bloom Studio</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonials__dots" id="testimonialDots">
+                        <button class="dot active" aria-label="Slide 1"></button>
+                        <button class="dot" aria-label="Slide 2"></button>
+                        <button class="dot" aria-label="Slide 3"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__cta">
+                <h2>Let's make something amazing together.</h2>
+                <a href="mailto:kmko00@naver.com" class="footer__hi">Start by saying hi</a>
+            </div>
+
+            <div class="footer__info">
+                <div class="footer__col">
+                    <h4>Information</h4>
+                    <p>123 Design Street<br>Brisbane, QLD 4000<br>Australia</p>
+                </div>
+                <div class="footer__col">
+                    <h4>Email</h4>
+                    <a href="mailto:kmko00@naver.com">kmko00@naver.com</a>
+                </div>
+                <div class="footer__col">
+                    <h4>Phone</h4>
+                    <a href="tel:+0000">+82 () 000 1111</a>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <a href="#" class="logo logo--small">Miyago</a>
+                <div class="footer__social">
+                    <a href="#" aria-label="Twitter">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </a>
+                    <a href="#" aria-label="Dribbble">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10c5.51 0 10-4.48 10-10S17.51 2 12 2zm6.605 4.61a8.502 8.502 0 0 1 1.93 5.314c-.281-.054-3.101-.629-5.943-.271-.065-.141-.141-.289-.223-.441-2.106.793-3.995 2.208-5.093 3.748a8.686 8.686 0 0 1-3.997-3.731c.012-.065.027-.129.042-.193 2.341-1.004 4.412-2.568 5.852-4.492 1.902 1.052 3.635 2.483 5.013 4.179zm-9.77-2.095c-1.279 1.633-3.122 3.01-5.337 3.984a8.575 8.575 0 0 1 1.364-4.605 8.837 8.837 0 0 1 3.973-.379zm-6.72 8.345a8.548 8.548 0 0 1 .477-2.236c2.152-.804 4.331-1.229 6.49-1.229.63 0 1.266.043 1.903.127-.274.575-.581 1.127-.913 1.659-3.227-.153-6.42 1.425-7.878 4.018a8.548 8.548 0 0 1 .921-.339zm9.75 8.844a8.467 8.467 0 0 1-5.757-2.228c1.787-1.519 4.66-2.332 7.886-2.332.261 0 .521.008.781.023a8.533 8.533 0 0 1-2.91 4.537z"/></svg>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 4.126 0 2.062 2.062 0 0 1-2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
